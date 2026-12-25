@@ -6,6 +6,12 @@ Solução ponta a ponta de IoT com arquitetura em nuvem, API REST stateless, con
 
 ---
 
+## 📌 O que este projeto faz? 
+
+Imagine milhares de sensores e veículos conectados enviando informações a cada segundo para a internet. Como processar tudo isso sem travar o sistema, sem perder dados e sem contar informações repetidas
+
+---
+
 ## Visão Geral da Arquitetura
 
 ```text
