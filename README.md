@@ -152,3 +152,11 @@ export GCP_REGION="us-central1"
 - Contêiner executado com usuário não-root (`appuser`) sobre `python:3.11-slim`.
 - Pseudonimização (`device_hash` SHA-256 truncado) e dados 100% sintéticos (conformidade LGPD).
 - API stateless escalável horizontalmente; idempotência garantida por `PRIMARY KEY (event_id)`.
+
+---
+
+## execução do GitHub Actions com falha e depois verde;
+
+execução do GitHub Actions com falha e depois verde;
+
+![execução do GitHub Actions com falha e depois verde;](docs/evidencias/github_actions_red_green.png)
