@@ -1,0 +1,33 @@
+# Ambientes e credenciais (NUNCA versionar)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+service-account*.json
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+.venv/
+.pytest_cache/
+.coverage
+
+# Dados e logs gerados em execução local
+data/
+*.db
+*.db-shm
+*.db-wal
+*.jsonl
+*.log
+
+# SO / IDE
+.DS_Store
+.vscode/
+.idea/

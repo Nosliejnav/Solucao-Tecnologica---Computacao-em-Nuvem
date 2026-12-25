@@ -1,0 +1,98 @@
+$ curl -v -sS http://127.0.0.1:18080/resumo
+*   Trying 127.0.0.1:18080...
+* Connected to 127.0.0.1 (127.0.0.1) port 18080 (#0)
+> GET /resumo HTTP/1.1
+> Host: 127.0.0.1:18080
+> User-Agent: curl/7.81.0
+> Accept: */*
+> 
+* Mark bundle as not supporting multiuse
+* HTTP 1.0, assume close after body
+< HTTP/1.0 200 OK
+< Date: Fri, 25 Dec 2026 15:40:30 GMT
+< Server: WSGIServer/0.2 CPython/3.10.12
+< Content-Type: application/json; charset=utf-8
+< Content-Length: 2355
+< X-Service: api-7453
+< X-App-Version: 7453-v1.0
+< 
+{ [2355 bytes data]
+* Closing connection 0
+{
+  "aluno_id": "aluno-7453",
+  "device_id": "device-7453",
+  "dlq_queue": "dlq-7453",
+  "versao": "7453-v1.0",
+  "gerado_em": "2026-12-25T15:40:30.000599Z",
+  "resumo": {
+    "eventos_recebidos": 7,
+    "eventos_validos": 4,
+    "eventos_unicos_persistidos": 4,
+    "duplicados_ignorados": 1,
+    "invalidos_dlq": 2,
+    "temperatura_media_c": 24.83,
+    "temperatura_min_c": 23.4,
+    "temperatura_max_c": 26.1,
+    "umidade_media_pct": 54.92,
+    "ultima_temperatura_c": 25.0,
+    "ultimo_evento_em": "2026-12-25T15:40:19Z"
+  },
+  "eventos_recentes": [
+    {
+      "event_id": "evt-7453-004",
+      "device_id": "device-7453",
+      "device_hash": "dev-16d73f77",
+      "temperatura_c": 25.0,
+      "umidade_pct": 54.1,
+      "event_timestamp": "2026-12-25T15:40:19Z",
+      "processed_at": "2026-12-25T15:40:29.578135Z",
+      "origem": "pubsub:telemetria-topic-7453"
+    },
+    {
+      "event_id": "evt-7453-003",
+      "device_id": "device-7453",
+      "device_hash": "dev-16d73f77",
+      "temperatura_c": 26.1,
+      "umidade_pct": 52.4,
+      "event_timestamp": "2026-12-25T15:40:09Z",
+      "processed_at": "2026-12-25T15:40:29.573539Z",
+      "origem": "pubsub:telemetria-topic-7453"
+    },
+    {
+      "event_id": "evt-7453-002",
+      "device_id": "device-7453",
+      "device_hash": "dev-16d73f77",
+      "temperatura_c": 24.8,
+      "umidade_pct": 55.0,
+      "event_timestamp": "2026-12-25T15:39:59Z",
+      "processed_at": "2026-12-25T15:40:29.568968Z",
+      "origem": "pubsub:telemetria-topic-7453"
+    },
+    {
+      "event_id": "evt-7453-001",
+      "device_id": "device-7453",
+      "device_hash": "dev-16d73f77",
+      "temperatura_c": 23.4,
+      "umidade_pct": 58.2,
+      "event_timestamp": "2026-12-25T15:39:49Z",
+      "processed_at": "2026-12-25T15:40:29.566595Z",
+      "origem": "pubsub:telemetria-topic-7453"
+    }
+  ],
+  "dlq_recentes": [
+    {
+      "event_id": "evt-7453-curl-bad",
+      "dlq_queue": "dlq-7453",
+      "motivo": "Campo 'temperatura_c' não pode ser nulo (null).",
+      "origem": "api-http",
+      "isolated_at": "2026-12-25T15:40:29.973736Z"
+    },
+    {
+      "event_id": "evt-7453-bad-999",
+      "dlq_queue": "dlq-7453",
+      "motivo": "Campo 'temperatura_c' não pode ser nulo (null).",
+      "origem": "pubsub:telemetria-topic-7453",
+      "isolated_at": "2026-12-25T15:40:29.575813Z"
+    }
+  ]
+}
