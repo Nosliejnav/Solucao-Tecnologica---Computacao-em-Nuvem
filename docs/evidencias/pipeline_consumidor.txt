@@ -1,0 +1,28 @@
+[CONSUMIDOR-7453] Iniciado | aluno=aluno-7453 topico=telemetria-topic-7453 dlq=dlq-7453
+[CONSUMIDOR-7453] msg_id=msg-faff2d6c59 event_id=evt-7453-001 -> VALIDO | persistido (Bronze+Silver) temp=23.4°C
+[CONSUMIDOR-7453] ACK enviado | msg_id=msg-faff2d6c59 status=valido acked_at=2026-12-25T15:40:29.568516Z
+[CONSUMIDOR-7453] msg_id=msg-01f271581a event_id=evt-7453-002 -> VALIDO | persistido (Bronze+Silver) temp=24.8°C
+[CONSUMIDOR-7453] ACK enviado | msg_id=msg-01f271581a status=valido acked_at=2026-12-25T15:40:29.570911Z
+[CONSUMIDOR-7453] msg_id=msg-59e348f870 event_id=evt-7453-002 -> DUPLICADO IGNORADO (idempotencia por event_id) | sem reescrita
+[CONSUMIDOR-7453] ACK enviado | msg_id=msg-59e348f870 status=duplicado_ignorado acked_at=2026-12-25T15:40:29.573130Z
+[CONSUMIDOR-7453] msg_id=msg-6f6aa1e890 event_id=evt-7453-003 -> VALIDO | persistido (Bronze+Silver) temp=26.1°C
+[CONSUMIDOR-7453] ACK enviado | msg_id=msg-6f6aa1e890 status=valido acked_at=2026-12-25T15:40:29.575408Z
+[CONSUMIDOR-7453] msg_id=msg-2415f36285 event_id=evt-7453-bad-999 -> INVALIDO (Campo 'temperatura_c' não pode ser nulo (null).) | isolado na DLQ 'dlq-7453'
+[CONSUMIDOR-7453] ACK enviado | msg_id=msg-2415f36285 status=invalido_dlq acked_at=2026-12-25T15:40:29.577742Z
+[CONSUMIDOR-7453] msg_id=msg-5f32c2aa24 event_id=evt-7453-004 -> VALIDO | persistido (Bronze+Silver) temp=25.0°C
+[CONSUMIDOR-7453] ACK enviado | msg_id=msg-5f32c2aa24 status=valido acked_at=2026-12-25T15:40:29.579918Z
+[CONSUMIDOR-7453] Total de mensagens processadas: 6
+[CONSUMIDOR-7453] Resumo consolidado (Gold):
+{
+  "eventos_recebidos": 6,
+  "eventos_validos": 4,
+  "eventos_unicos_persistidos": 4,
+  "duplicados_ignorados": 1,
+  "invalidos_dlq": 1,
+  "temperatura_media_c": 24.83,
+  "temperatura_min_c": 23.4,
+  "temperatura_max_c": 26.1,
+  "umidade_media_pct": 54.92,
+  "ultima_temperatura_c": 25.0,
+  "ultimo_evento_em": "2026-12-25T15:40:19Z"
+}

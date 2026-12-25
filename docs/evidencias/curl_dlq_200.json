@@ -1,0 +1,37 @@
+$ curl -sS http://127.0.0.1:18080/dlq
+{
+  "aluno_id": "aluno-7453",
+  "dlq_queue": "dlq-7453",
+  "total": 2,
+  "eventos": [
+    {
+      "id": 2,
+      "event_id": "evt-7453-curl-bad",
+      "dlq_queue": "dlq-7453",
+      "motivo": "Campo 'temperatura_c' não pode ser nulo (null).",
+      "origem": "api-http",
+      "isolated_at": "2026-12-25T15:40:29.973736Z",
+      "payload": {
+        "event_id": "evt-7453-curl-bad",
+        "device_id": "device-7453",
+        "timestamp": "2026-12-25T12:40:00Z",
+        "temperatura_c": null
+      }
+    },
+    {
+      "id": 1,
+      "event_id": "evt-7453-bad-999",
+      "dlq_queue": "dlq-7453",
+      "motivo": "Campo 'temperatura_c' não pode ser nulo (null).",
+      "origem": "pubsub:telemetria-topic-7453",
+      "isolated_at": "2026-12-25T15:40:29.575813Z",
+      "payload": {
+        "event_id": "evt-7453-bad-999",
+        "device_id": "device-7453",
+        "timestamp": "2026-12-25T15:40:29Z",
+        "temperatura_c": null,
+        "umidade_pct": 60.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+.git
+.gitignore
+.github
+.env
+.env.*
+*.pem
+*.key
+*.md
+docs/
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+test_app.py
+deploy_cloud_run.sh
