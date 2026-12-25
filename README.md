@@ -146,6 +146,14 @@ export GCP_REGION="us-central1"
 
 ---
 
+## CI Pipeline
+
+execução do GitHub Actions com falha e depois verde;
+
+![execução do GitHub Actions com falha e depois verde;](docs/evidencias/github_actions_red_green.png)
+
+---
+
 ## Segurança e Boas Práticas
 
 - Zero credenciais, chaves ou arquivos `.env` no repositório (verificado automaticamente no CI).
@@ -153,10 +161,6 @@ export GCP_REGION="us-central1"
 - Pseudonimização (`device_hash` SHA-256 truncado) e dados 100% sintéticos (conformidade LGPD).
 - API stateless escalável horizontalmente; idempotência garantida por `PRIMARY KEY (event_id)`.
 
----
 
-## execução do GitHub Actions com falha e depois verde;
 
-execução do GitHub Actions com falha e depois verde;
 
-![execução do GitHub Actions com falha e depois verde;](docs/evidencias/github_actions_red_green.png)
