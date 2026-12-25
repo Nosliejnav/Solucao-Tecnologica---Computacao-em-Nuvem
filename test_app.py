@@ -72,8 +72,7 @@ class TestProjetoIntegrador7453(unittest.TestCase):
         status, data = _wsgi_request("GET", "/health")
         self.assertEqual(status, 200)
         self.assertEqual(data["status"], "healthy")
-        # Falha intencional para evidência RED no GitHub Actions (7453)
-        self.assertEqual(data["aluno_id"], "aluno-0000-falha-ci")
+        self.assertEqual(data["aluno_id"], "aluno-7453")
         self.assertTrue(data["stateless"])
 
     def test_telemetria_valida_e_duplicada_idempotente(self) -> None:
