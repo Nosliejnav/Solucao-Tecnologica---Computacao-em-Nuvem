@@ -1,0 +1,34 @@
+Run ID: 51808939112 | Branch: feat/arquitetura-nuvem-7453 | Commit: 5bf0234 | Status: completed | Conclusao: failure
+URL: https://github.com/Nosliejnav/Solucao-Tecnologica---Computacao-em-Nuvem/actions/runs/51808939112
+  Job: Testes Unitários e Segurança (7453) -> failure
+    - Verificar ausência de arquivos .env versionados: success
+    - Executar testes automatizados (pytest): failure
+  Job: Build Docker, Usuário Não-Root e Pipeline IoT (7453) -> skipped
+
+Run ID: 51809050074 | Branch: feat/arquitetura-nuvem-7453 | Commit: 0233619 | Status: completed | Conclusao: success
+URL: https://github.com/Nosliejnav/Solucao-Tecnologica---Computacao-em-Nuvem/actions/runs/51809050074
+  Job: Testes Unitários e Segurança (7453) -> success
+    - Verificar ausência de arquivos .env versionados: success
+    - Executar testes automatizados (pytest): success
+  Job: Build Docker, Usuário Não-Root e Pipeline IoT (7453) -> success
+    - Build da imagem versionada (sem :latest): success
+    - Coletar docker history: success
+    - Executar contêiner api-7453 e validar whoami não-root: success
+    - Validar contrato HTTP (curl -v 200 e 400): success
+    - Testar orquestração Docker Compose + Pipeline IoT: success
+    - Publicar resumo das evidências no Step Summary: success
+    - Upload das evidências como artefato: success
+
+Run ID: 51810511074 | Branch: main | Commit: 5f27c86 | Status: completed | Conclusao: success
+URL: https://github.com/Nosliejnav/Solucao-Tecnologica---Computacao-em-Nuvem/actions/runs/51810511074
+  Job: Testes Unitários e Segurança (7453) -> success
+    - Verificar ausência de arquivos .env versionados: success
+    - Executar testes automatizados (pytest): success
+  Job: Build Docker, Usuário Não-Root e Pipeline IoT (7453) -> success
+    - Build da imagem versionada (sem :latest): success
+    - Coletar docker history: success
+    - Executar contêiner api-7453 e validar whoami não-root: success
+    - Validar contrato HTTP (curl -v 200 e 400): success
+    - Testar orquestração Docker Compose + Pipeline IoT: success
+    - Publicar resumo das evidências no Step Summary: success
+    - Upload das evidências como artefato: success
